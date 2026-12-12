@@ -2,6 +2,7 @@ import { cp, mkdir, rm, readdir, readFile } from 'node:fs/promises';
 
 await rm('dist', { recursive: true, force: true });
 await mkdir('dist/proyectos', { recursive: true });
+await cp('proyectos/marcas', 'dist/proyectos/marcas', { recursive: true });
 for (const file of ['index.html', 'estilos.css', 'portfolio.js', 'robots.txt', 'sitemap.xml', 'social-preview.png', 'profile-preview-light.png', 'profile-preview-dark.png', 'favicon.ico', 'favicon-96.png', 'apple-touch-icon.png']) {
   await cp(file, `dist/${file}`);
 }
