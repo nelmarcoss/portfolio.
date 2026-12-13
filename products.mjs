@@ -1,0 +1,118 @@
+import { mkdir, writeFile } from "node:fs/promises";
+const products = [
+  [
+    "platto",
+    "/demo/",
+    "Restaurantes y bares",
+    "De la cocina a la mesa",
+    "Cambia un precio, marca un plato como agotado y revisa cómo queda la carta antes del servicio.",
+    "Carta digital con QR",
+    "Fotos y alérgenos",
+    "Identidad del restaurante",
+    "Nueva versión para imprimir la carta con los platos disponibles y sus alérgenos."
+  ],
+  [
+    "puntual",
+    "/demo/agenda/",
+    "Barberías y peluquerías",
+    "Un hueco para cada cliente",
+    "Prueba la agenda de una barbería. Cambia una cita de profesional y revisa los turnos antes de abrir nuevas horas.",
+    "Reserva desde el móvil",
+    "Agenda y lista de espera",
+    "Clientes y caja",
+    "Arrastra una cita, confirma el cambio y consulta la ocupación de cada profesional."
+  ],
+  [
+    "apunto",
+    "/demo/",
+    "Talleres mecánicos",
+    "Del elevador a la entrega",
+    "Recibe un vehículo, prepara un presupuesto y consulta qué verá su propietario cuando esté listo para recoger.",
+    "Órdenes por vehículo",
+    "Presupuestos y recambios",
+    "Entrega y pago en taller",
+    "El tablero agrupa las órdenes abiertas por fase y destaca las fechas vencidas."
+  ],
+  [
+    "estancia",
+    "/demo/",
+    "Hoteles y casas rurales",
+    "Todo listo para la llegada",
+    "Consulta la disponibilidad, prepara una habitación y prueba el recorrido del huésped en un alojamiento de ejemplo.",
+    "Unidades y cupos",
+    "Reservas y tarifas",
+    "Limpieza e incidencias",
+    "Consulta la ocupación de las siete próximas noches descontando los bloqueos."
+  ],
+  [
+    "amano",
+    "/demo/resumen/",
+    "Inventario de empresa",
+    "Cada equipo en su sitio",
+    "Prepara un kit de trabajo, registra una entrega y sigue el material desde su etiqueta QR hasta su devolución.",
+    "Material y ubicaciones",
+    "Préstamos y reservas",
+    "Actas de entrega",
+    "Compara la depreciación estimada del material a tres, cinco y siete años."
+  ],
+  [
+    "atlas",
+    "/",
+    "Patrimonio personal",
+    "Tu patrimonio mes a mes",
+    "Organiza las cuentas y las inversiones para comparar los saldos registrados a lo largo del tiempo.",
+    "Cuentas y carteras",
+    "Cierres mensuales",
+    "Informes y evolución",
+    "El gráfico permite comparar periodos y consultar los importes por fecha."
+  ],
+  [
+    "tramo",
+    "/demo",
+    "Envíos y paquetería",
+    "Una vista de tus envíos",
+    "Abre un envío de ejemplo, sigue sus paradas en el mapa y localiza los paquetes que necesitan atención.",
+    "Varios transportistas",
+    "Rutas y avisos",
+    "Historial de envíos",
+    "Filtra por transportista o incidencia y consulta las entregas completadas."
+  ],
+  [
+    "nodo",
+    "/",
+    "Herramientas de sistemas",
+    "Tu mesa de trabajo",
+    "Busca herramientas por tarea, organiza tus favoritas y prepara informes sin empezar de cero cada vez.",
+    "Herramientas locales",
+    "Seguimiento de webs",
+    "Informes técnicos",
+    "Mi espacio reúne tus favoritos, herramientas recientes y dominios seguidos."
+  ]
+];
+
+for (const [name, route, sector, title, lead, first, second, third, change] of products) {
+  const demo = route !== "/";
+  const folder = `dist/proyectos/${name}`;
+  await mkdir(folder, {recursive:true});
+  await writeFile(folder + "/index.html", `<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${name} · ${sector} | NMC Labs</title><meta name="description" content="${lead}"><meta name="robots" content="noindex,follow">
+<link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/estilos.css?v=20261213">
+<script type="module" src="/system-language-init.mjs"></script><script defer src="/brief.js"></script></head>
+<body><header class="header wrap"><a class="sheet-brand" href="/"><img src="/proyectos/marcas/${name}.svg" alt="" width="34" height="34">${name}</a>
+<a class="sheet-back" href="/#${name}-titulo">Volver al portfolio</a></header>
+<main class="wrap"><section class="product-intro"><div><strong>${sector}</strong><h1>${title}</h1><p>${lead}</p>
+<a class="button" href="https://${name}.nmclabs.dev${route}" target="_blank" rel="noopener noreferrer">${demo ? "Probar la demo":"Abrir la web"}</a>
+<a class="product-more" href="#propuesta">Preparar una propuesta</a></div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="/proyectos/${name}-brand-dark.webp"><img src="/proyectos/${name}-brand-light.webp" alt="${name}"></picture></section>
+<div class="product-points">${[first,second,third].map((item,i)=>`<div><small>0${i+1}</small><strong>${item}</strong></div>`).join("")}</div>
+<div class="product-update"><strong>Última mejora</strong>${change}</div>
+<section class="request-box" id="propuesta"><div><h2>Cuéntame qué necesitas</h2>
+<p>Elige el alcance y prepara un correo para solicitar una propuesta. Podrás revisarlo antes de enviarlo.</p>
+${demo ? "<p>Preparado para probar con datos ficticios. El despliegue para tu negocio se valora por separado.</p>":""}
+<a href="mailto:info@nmclabs.dev">info@nmclabs.dev</a></div>
+<form data-product="${name}"><label>Tipo de proyecto<select name="scope"><option value="brand">Adaptar a mi marca</option><option value="integration">Conectar con otro sistema</option><option value="custom">Desarrollar una solución a medida</option></select></label>
+<label>Necesidades del proyecto<textarea maxlength="480" name="brief"></textarea></label>
+<button class="button" type="submit">Preparar correo</button></form></section></main>
+<footer class="wrap"><a href="/">NMC Labs</a> · <a href="/estado/">Estado de las webs</a></footer></body></html>`);
+}

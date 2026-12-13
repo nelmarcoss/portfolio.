@@ -28,3 +28,6 @@ for(const row of JSON.parse(await readFile('docs/readme-images.json','utf8'))){
  const bytes=await readFile(row.image);
  if(createHash('sha256').update(bytes).digest('hex')!==row.sha256)throw Error('Preview integrity mismatch: '+row.image);
 }
+
+await import("./products.mjs");
+await cp("brief.js","dist/brief.js");
