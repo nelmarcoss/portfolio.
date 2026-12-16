@@ -1,7 +1,7 @@
 // Fixed public origins only. No user-provided hosts or query parameters.
 const services = [
   "nmclabs", "platto", "puntual", "apunto", "estancia", "amano", "atlas",
-  "tramo", "nodo", "tiny", "granja", "audio", "29n", "gtacountdown",
+  "tramo", "nodo", "agenda", "tiny", "granja", "audio", "29n", "gtacountdown",
   "estanque", "tinyspace", "skullscape",
 ];
 const origin = name => "https://" + (name === "nmclabs" ? "" : name + ".") + "nmclabs.dev/";

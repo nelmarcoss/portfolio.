@@ -22,6 +22,7 @@ Mi espacio para desarrollar aplicaciones, explorar ideas y compartir mi evoluci�
 ## Qué incluye
 
 - platto, puntual, amano, estancia, apunto, atlas y tramo como proyectos destacados, con año y contexto.
+- [Agenda](https://agenda.nmclabs.dev/) es el cuaderno privado de soporte de NMC Labs. La portada usa datos ficticios.
 - nodo se presenta en la sección Herramientas, junto a los proyectos interactivos, separado de las soluciones de negocio. Incluye 100 herramientas de sistemas con DNS público bajo autorización, diagnósticos e informes de correo, redes y VLAN, logs, revisión de configuraciones, soporte, accesos individuales, copias, scripts, archivos y datos. Cada herramienta tiene página propia, guía y acceso directo. Buscador, seis áreas en la navegación superior, editor de racks 2D, procesos aislados y portadas adaptadas al sistema.
 - apunto: talleres de coches y motos con citas, recepción, presupuestos y adicionales, planificación de recursos, piezas, historial, cobro presencial, resguardo y mantenimiento. Demo local con avisos e importes simulados.
 - estancia: reservas, cantidad de alojamientos, galerías etiquetadas, temporadas, check-in e incidencias del huésped e informes; correos en vista previa y conexiones con canales como implantación a preparar.
@@ -95,3 +96,7 @@ npm run build
 ```
 
 Todas las dependencias directas se han contrastado con la etiqueta estable `latest` del registro npm. Node 26.13.1 es la versión estable LTS; se excluyen las versiones alfa y beta. El entorno usa npm 12.2.3, lockfiles actualizados y versiones exactas. Se mantienen activas las comprobaciones de auditoría, los avisos de actualización y la restricción de descargas remotas de npm 12.
+
+## Agenda · Intervenciones y soporte técnico
+
+<picture class="project-cover"><source media="(prefers-color-scheme: dark)" srcset="https://nmclabs.dev/proyectos/agenda-brand-dark.webp"><img src="https://nmclabs.dev/proyectos/agenda-brand-light.webp" width="1200" height="750" alt="Agenda de NMC Labs con datos ficticios"></picture>
