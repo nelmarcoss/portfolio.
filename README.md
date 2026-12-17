@@ -22,7 +22,7 @@ Mi espacio para desarrollar aplicaciones, explorar ideas y compartir mi evoluci�
 ## Qué incluye
 
 - platto, puntual, amano, estancia, apunto, atlas y tramo como proyectos destacados, con año y contexto.
-- [Agenda](https://agenda.nmclabs.dev/) es el cuaderno privado de soporte de NMC Labs. La portada usa datos ficticios.
+- [Agenda](https://agenda.nmclabs.dev/) organiza visitas, equipos y pendientes en espacios cifrados. [Demo con datos ficticios](https://agenda.nmclabs.dev/demo).
 - nodo se presenta en la sección Herramientas, junto a los proyectos interactivos, separado de las soluciones de negocio. Incluye 100 herramientas de sistemas con DNS público bajo autorización, diagnósticos e informes de correo, redes y VLAN, logs, revisión de configuraciones, soporte, accesos individuales, copias, scripts, archivos y datos. Cada herramienta tiene página propia, guía y acceso directo. Buscador, seis áreas en la navegación superior, editor de racks 2D, procesos aislados y portadas adaptadas al sistema.
 - apunto: talleres de coches y motos con citas, recepción, presupuestos y adicionales, planificación de recursos, piezas, historial, cobro presencial, resguardo y mantenimiento. Demo local con avisos e importes simulados.
 - estancia: reservas, cantidad de alojamientos, galerías etiquetadas, temporadas, check-in e incidencias del huésped e informes; correos en vista previa y conexiones con canales como implantación a preparar.
