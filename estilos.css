@@ -162,6 +162,7 @@ footer.wrap { padding-block: 36px; }
 .project[aria-labelledby="29n-titulo"] { --paper: #cddff1; }
 .project[aria-labelledby="tinyspace-titulo"] { --paper: #f2dfc5; }
 .project[aria-labelledby="skullscape-titulo"] { --paper: #ded8ef; }
+.project[aria-labelledby="distrito-titulo"] { --paper: #c4e6e2; }
 .cover {
   grid-area: art;
   width: 100%;
@@ -325,7 +326,7 @@ figcaption { font-size: .9rem; margin-top: 10px; color: var(--muted); }
   .hero-art { width: min(89%, 380px); justify-self: center; }
   .eyebrow { font-size: .7rem; }
   .filters { justify-content: space-between; flex-wrap: wrap; gap: 4px 0; }
-  .filters button { padding-inline: 2.4vw; font-size: .85rem; }
+  .filters button { padding-inline: 2vw; font-size: .85rem; }
   .gallery { grid-template-columns: minmax(0,1fr); }
   .caption p { min-height: 0; }
   [data-view="list"] .project, [data-view="list"] .project:has(details[open]) {
@@ -351,6 +352,9 @@ figcaption { font-size: .9rem; margin-top: 10px; color: var(--muted); }
   .filters button { padding-inline: 2vw; font-size: .8rem; }
   .case-meta { grid-template-columns: 1fr; }
 }
+@media (max-width: 440px) {
+  .filters button { flex: 1 0 32%; }
+}
 @media (max-width: 400px) {
   .header nav a, .header nav a:last-child { font-size: .79rem; }
   .header nav { gap: 10px; }
@@ -361,7 +365,6 @@ figcaption { font-size: .9rem; margin-top: 10px; color: var(--muted); }
 @media (max-width: 360px) {
   .header:has(nav) { flex-direction: column; padding: 12px 0; }
   .header nav { gap: 24px; }
-  .filters { display: grid; grid-template-columns: 1fr 1fr; }
 }
 @media (prefers-reduced-motion: no-preference) {
   html:focus-within { scroll-behavior: smooth; }

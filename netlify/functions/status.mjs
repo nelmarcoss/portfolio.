@@ -2,7 +2,7 @@
 const services = [
   "nmclabs", "platto", "puntual", "apunto", "estancia", "amano", "atlas",
   "tramo", "nodo", "agenda", "tiny", "granja", "audio", "29n", "gtacountdown",
-  "estanque", "tinyspace", "skullscape",
+  "estanque", "tinyspace", "skullscape", "distrito",
 ];
 const origin = name => "https://" + (name === "nmclabs" ? "" : name + ".") + "nmclabs.dev/";
 const ttl = 900;

@@ -12,18 +12,18 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
     <link rel="preload" href="/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="estilos.css?v=20261223-2" />
+    <link rel="stylesheet" href="estilos.css?v=20261223-3" />
     <script src="portfolio.js" defer></script>
     <meta
       name="description"
-      content="NMC Labs: desarrollo web y proyectos digitales propios. Descubre platto, puntual, amano, estancia, apunto, Agenda, nodo, atlas y tramo, con diseño adaptable y experiencias prácticas."
+      content="NMC Labs: desarrollo web y proyectos digitales propios. Descubre platto, puntual, amano, estancia, apunto, Agenda, nodo, atlas, tramo y el juego de ciudades Distrito."
     />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="NMC Labs · Desarrollo web y proyectos digitales" />
     <meta
       name="twitter:description"
-      content="NMC Labs: desarrollo web y proyectos digitales propios. Descubre platto, puntual, amano, estancia, apunto, Agenda, nodo, atlas y tramo, con diseño adaptable y experiencias prácticas."
+      content="NMC Labs: desarrollo web y proyectos digitales propios. Descubre platto, puntual, amano, estancia, apunto, Agenda, nodo, atlas, tramo y el juego de ciudades Distrito."
     />
     <meta name="twitter:image" content="https://nmclabs.dev/social-preview.png" />
     <meta property="og:type" content="website" />
@@ -32,14 +32,14 @@
     <meta property="og:title" content="NMC Labs · Desarrollo web y proyectos digitales" />
     <meta
       property="og:description"
-      content="NMC Labs: desarrollo web y proyectos digitales propios. Descubre platto, puntual, amano, estancia, apunto, Agenda, nodo, atlas y tramo, con diseño adaptable y experiencias prácticas."
+      content="NMC Labs: desarrollo web y proyectos digitales propios. Descubre platto, puntual, amano, estancia, apunto, Agenda, nodo, atlas, tramo y el juego de ciudades Distrito."
     />
     <meta property="og:url" content="https://nmclabs.dev/" />
     <meta property="og:image" content="https://nmclabs.dev/social-preview.png" />
     <meta property="og:image:alt" content="Presentación de NMC Labs" />
     <link rel="canonical" href="https://nmclabs.dev/" />
     <!-- prettier-ignore -->
-    <script id="site-schema" type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://nmclabs.dev/#organization","name":"NMC Labs","alternateName":"NMCLabs","url":"https://nmclabs.dev/","logo":"https://nmclabs.dev/proyectos/favicon2.png","sameAs":["https://github.com/nelmarcoss","https://www.linkedin.com/in/nelmarcos/"]},{"@type":"WebSite","@id":"https://nmclabs.dev/#website","url":"https://nmclabs.dev/","name":"NMC Labs","alternateName":"NMCLabs","description":"NMC Labs: desarrollo web y proyectos digitales propios. Descubre platto, puntual, amano, estancia, apunto, Agenda, nodo, atlas y tramo, con diseño adaptable y experiencias prácticas.","inLanguage":"es","publisher":{"@id":"https://nmclabs.dev/#organization"}}]}</script>
+    <script id="site-schema" type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://nmclabs.dev/#organization","name":"NMC Labs","alternateName":"NMCLabs","url":"https://nmclabs.dev/","logo":"https://nmclabs.dev/proyectos/favicon2.png","sameAs":["https://github.com/nelmarcoss","https://www.linkedin.com/in/nelmarcos/"]},{"@type":"WebSite","@id":"https://nmclabs.dev/#website","url":"https://nmclabs.dev/","name":"NMC Labs","alternateName":"NMCLabs","description":"NMC Labs: desarrollo web y proyectos digitales propios. Descubre platto, puntual, amano, estancia, apunto, Agenda, nodo, atlas, tramo y el juego de ciudades Distrito.","inLanguage":"es","publisher":{"@id":"https://nmclabs.dev/#organization"}}]}</script>
   </head>
   <body id="inicio">
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -139,13 +139,14 @@
         <div class="toolbar">
           <h2 id="proyectos-titulo">
             Proyectos
-            <sup aria-live="polite" aria-atomic="true">14</sup>
+            <sup aria-live="polite" aria-atomic="true">15</sup>
           </h2>
           <div class="filters" role="group" aria-label="Filtrar proyectos" hidden>
             <button type="button" data-filter="all" aria-pressed="true">Todos</button>
             <button type="button" data-filter="apps" aria-pressed="false">Aplicaciones</button>
             <button type="button" data-filter="tools" aria-pressed="false">Herramientas</button>
             <button type="button" data-filter="archive" aria-pressed="false">Rediseños</button>
+            <button type="button" data-filter="games" aria-pressed="false">Juegos</button>
           </div>
           <div class="views" role="group" aria-label="Vista de proyectos" hidden>
             <button type="button" aria-label="Vista de cuadrícula" data-view="grid" aria-pressed="true">
@@ -1243,6 +1244,76 @@
                   <h4>Tu modelo. Tu firma</h4>
                   <p>Tres modelos, comparador y personalización de acabados, almohadillas y grabado.</p>
                 </section>
+              </div>
+            </details>
+          </article>
+
+          <article class="project" data-group="games" aria-labelledby="distrito-titulo">
+            <a
+              class="cover"
+              href="https://distrito.nmclabs.dev/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Abrir Distrito en una pestaña nueva"
+            >
+              <img src="ilustraciones/distrito.webp" width="512" height="512" alt="" loading="lazy" />
+              <svg class="icon" aria-hidden="true" width="20" height="20"><use href="#out" /></svg>
+            </a>
+            <div class="caption">
+              <h3 id="distrito-titulo">
+                <a href="/proyectos/distrito/">
+                  <span translate="no">Distrito</span>
+                  <span class="sr-only">· Detalles del proyecto</span>
+                  <svg class="icon" aria-hidden="true" width="18" height="18"><use href="#next" /></svg>
+                </a>
+              </h3>
+              <span class="year"><time datetime="2026">2026</time></span>
+              <p>Construye una ciudad y sigue a sus vecinos.</p>
+            </div>
+            <a class="project-action" href="https://distrito.nmclabs.dev/" target="_blank" rel="noopener noreferrer">
+              Jugar
+              <span class="sr-only" translate="no">· Distrito</span>
+              <span class="sr-only">(pestaña nueva)</span>
+              <svg class="icon" aria-hidden="true" width="18" height="18"><use href="#out" /></svg>
+            </a>
+            <details>
+              <summary>
+                <span>
+                  Detrás del proyecto
+                  <span class="sr-only" translate="no">· Distrito</span>
+                </span>
+                <span class="origin-toggle" aria-hidden="true">+</span>
+              </summary>
+              <picture>
+                <source media="(prefers-color-scheme: dark)" srcset="proyectos/distrito-brand-dark.webp" />
+                <img
+                  src="proyectos/distrito-brand-light.webp"
+                  width="1200"
+                  height="750"
+                  alt="Vista isométrica de Distrito con calles, viviendas y parques junto al agua"
+                  loading="lazy"
+                />
+              </picture>
+              <p>
+                En Distrito puedes seguir a un vecino de casa al trabajo. Prueba a abrir una calle, observa el
+                tráfico al caer la noche y consulta cómo ha cambiado su recorrido.
+              </p>
+              <div class="origin-content" role="group" aria-label="La idea de Distrito">
+                <div>
+                  <span class="origin-label">LA IDEA</span>
+                  <p>Ver la ciudad desde dos puntos de vista, el del ayuntamiento y el de quienes viven en ella.</p>
+                </div>
+                <div>
+                  <span class="origin-label">EL RETO</span>
+                  <p>¿Cómo se nota en la vida de una familia que hayas decidido construir una escuela en su barrio?</p>
+                </div>
+                <div>
+                  <span class="origin-label">LA DECISIÓN</span>
+                  <p>
+                    Cada vecino tiene una historia y una rutina. Puedes guardarlo en favoritos y volver a su ficha
+                    meses después para ver dónde vive, qué estudia o en qué trabaja.
+                  </p>
+                </div>
               </div>
             </details>
           </article>

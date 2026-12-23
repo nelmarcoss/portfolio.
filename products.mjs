@@ -99,6 +99,18 @@ const products = [
     "Seguimiento de webs",
     "Informes técnicos",
     "Mi espacio reúne tus favoritos, herramientas recientes y dominios seguidos."
+  ],
+  [
+    "distrito",
+    "/",
+    "Juego de simulación urbana",
+    "Tu ciudad, a pie de calle",
+    "Elige un mapa, conecta los barrios con calles y puentes y decide en qué invertir el presupuesto municipal. Sigue a un vecino para ver cómo vive en la ciudad que has construido.",
+    "Tres mapas con climas distintos",
+    "Tráfico de día y de noche",
+    "Familias y vida de barrio",
+    "En Puerto Alba, Río Claro y Bahía Norte puedes observar el tráfico a distintas horas y seguir los trayectos de tus vecinos por el mapa.",
+    "Distrito"
   ]
 ];
 
@@ -138,7 +150,7 @@ for (const [name, route, sector, title, lead, first, second, third, change, labe
         <strong>${sector}</strong>
         <h1>${title}</h1>
         <p>${lead}</p>
-        <a class="button" href="https://${name}.nmclabs.dev${route}" target="_blank" rel="noopener noreferrer">${demo ? "Probar la demo" : "Abrir la web"}</a>
+        <a class="button" href="https://${name}.nmclabs.dev${route}" target="_blank" rel="noopener noreferrer">${name === "distrito" ? "Jugar" : demo ? "Probar la demo" : "Abrir la web"}</a>
         <a class="product-more" href="#propuesta">Preparar una propuesta</a>
       </div>
       <picture>

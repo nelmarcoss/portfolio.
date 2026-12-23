@@ -24,6 +24,8 @@
 
 - Agenda · Las dos portadas WebP de 1200 × 750 muestran la pantalla de Inicio de la demo con datos ficticios y los temas claro y oscuro del sistema.
 
+- Distrito · Las portadas WebP de 1200 × 750 muestran el juego de día y de noche. El símbolo de la ficha procede del icono original de Distrito. La ilustración de la galería se dibujó en SVG y se exportó desde `scripts/distrito.svg`.
+
 ## Galería y presentación
 
 - Las ilustraciones de `ilustraciones/` se generaron con IA para el portfolio y se optimizaron en WebP. La imagen del ordenador se sirve en dos tamaños. Las miniaturas en tinta se integran sobre fondos de color mediante CSS. Las capturas y portadas de producto se conservan dentro de las fichas y los desplegables.

@@ -12,12 +12,12 @@ test('cada filtro tiene proyectos y el contador inicial incluye toda la galería
   const filters = values(html, /data-filter="([^"]+)"/g);
   assert.deepEqual(new Set(filters), new Set(['all', ...groups]));
   assert.equal(Number(html.match(/<sup[^>]*>(\d+)<\/sup>/)[1]), groups.length);
-  assert.equal(groups.length, 14);
+  assert.equal(groups.length, 15);
 });
 
 test('cada tarjeta da acceso directo a la demo o a la web actual sin depender de JavaScript', () => {
   const cards = values(html, /<article class="project"[^>]*>([\s\S]*?)<\/article>/g);
-  assert.equal(cards.length, 14);
+  assert.equal(cards.length, 15);
   for (const card of cards) {
     const site = card.match(/class="cover"\s+href="([^"]+)"/)[1];
     const links = [...card.matchAll(/<a class="project-action" href="([^"]+)" target="_blank" rel="noopener noreferrer">\s*([^<]+)/g)];
@@ -25,7 +25,7 @@ test('cada tarjeta da acceso directo a la demo o a la web actual sin depender de
     const [, href, label] = links[0];
     const demo = href !== site;
     if (demo) assert.ok(href.startsWith(site + 'demo'), href);
-    assert.equal(label.trim(), demo ? 'Probar la demo' : 'Visitar web', site);
+    assert.equal(label.trim(), site === 'https://distrito.nmclabs.dev/' ? 'Jugar' : demo ? 'Probar la demo' : 'Visitar web', site);
     assert.ok(dictionary[label.trim()], label);
     assert.doesNotMatch(card, /Ver ficha/);
     for (const path of values(card, /<a href="(\/?proyectos\/[^"]+)"/g)) {
@@ -51,5 +51,23 @@ test('la galería conserva las anclas, portadas y enlaces accesibles de cada pro
       await access(new URL(file, root));
     }
   }
-  assert.equal(names.size, 14);
+  assert.equal(names.size, 15);
+});
+
+test('Distrito se puede filtrar, abrir y jugar desde la galería en ambos idiomas', () => {
+  const section = html.split('<div class="gallery">')[1].split('</section>\n      <section class="about')[0];
+  const cards = values(section, /<article class="project"[^>]+aria-labelledby="([^"]+)"/g);
+  assert.equal(cards.length, 15);
+  assert.equal(cards.at(-1), 'distrito-titulo');
+  const card = section.match(/<article class="project" data-group="games" aria-labelledby="distrito-titulo">([\s\S]*?)<\/article>/)[1];
+  assert.ok(html.includes('data-filter="games" aria-pressed="false">Juegos</button>'));
+  assert.equal(dictionary.Juegos, 'Games');
+  assert.equal(dictionary.Jugar, 'Play');
+  assert.equal(values(card, /href="(https:\/\/distrito\.nmclabs\.dev\/)"/g).length, 2);
+  assert.ok(card.includes('href="/proyectos/distrito/"'));
+  for (const text of [...values(card, /<p>([\s\S]*?)<\/p>/g), ...values(card, /(?:alt|aria-label)="([^"]+)"/g)]) {
+    const key = text.trim().replace(/\s+/g,' ');
+    assert.ok(dictionary[key], key);
+  }
+  assert.ok(JSON.parse(html.match(/<script id="site-schema"[^>]+>(.*?)<\/script>/)[1])['@graph'].some(item => item.description?.includes('Distrito')));
 });

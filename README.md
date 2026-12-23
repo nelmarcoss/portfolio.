@@ -21,14 +21,25 @@ Mi espacio para desarrollar aplicaciones, explorar ideas y compartir mi evoluci�
 
 ## Qué incluye
 
-La galería reúne 14 proyectos. Puedes elegir entre cuadrícula y lista, filtrar por categoría y desplegar cada tarjeta para conocer su historia. Las ilustraciones enlazan con las webs. Los nombres con flecha llevan a la presentación del producto o a la historia del rediseño. Cada tarjeta ofrece un acceso directo a la demo pública si existe o a la web actual. Los originales siguen disponibles en «Antes y después».
+La galería reúne 15 proyectos. Puedes elegir entre cuadrícula y lista, filtrar por categoría y desplegar cada tarjeta para conocer su historia. Las ilustraciones enlazan con las webs. Los nombres con flecha llevan a la presentación del producto o a la historia del rediseño. Cada tarjeta ofrece un acceso directo a la demo pública si existe o a la web actual. Los originales siguen disponibles en «Antes y después».
 
 - **Aplicaciones** para cartas digitales (platto), reservas (puntual), inventario (amano), talleres (apunto), alojamientos (estancia), patrimonio (atlas) y envíos (tramo).
 - **Herramientas** de sistemas (nodo) y asistencia técnica (Agenda), junto con los proyectos interactivos GTA VI y 29N.
 - **Rediseños** de Tinyspace, El Estanque Azul y Skullscape, con las dos versiones de cada web y sus casos de estudio.
+- **Juegos** de simulación urbana con Distrito.
 - [Estado de las webs](https://nmclabs.dev/estado/) con la disponibilidad de las portadas públicas.
 
 Sin JavaScript se muestran todos los proyectos, las fichas y los enlaces de contacto. Los filtros y el formulario para preparar el correo se activan al cargar sus scripts. La web sigue las preferencias del sistema para el modo oscuro y la reducción de movimiento.
+
+## Distrito · Juego de simulación urbana
+
+[Ver ficha](https://nmclabs.dev/proyectos/distrito/) · [Jugar a Distrito](https://distrito.nmclabs.dev/)
+
+<a href="https://distrito.nmclabs.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://nmclabs.dev/proyectos/distrito-brand-dark.webp"><img src="https://nmclabs.dev/proyectos/distrito-brand-light.webp" width="1200" height="750" alt="Vista isométrica de Distrito con calles, viviendas y parques junto al agua"></picture></a>
+
+Elige entre Puerto Alba, Río Claro y Bahía Norte. Cada mapa tiene su propio clima. Conecta barrios, abre una escuela o construye un puente y comprueba cómo afecta a los vecinos. Puedes seguir a una persona en el mapa, observar el tráfico de día y de noche y volver a su ficha cuando pasen los meses.
+
+La partida de cada mapa se guarda en el navegador. Para continuar en otro dispositivo, exporta la partida desde el juego e importa allí el archivo.
 
 ## Agenda · Intervenciones y soporte técnico
 
@@ -71,7 +82,7 @@ Netlify construye `main` con `node build.mjs` y publica `dist/`. Dominio: https:
 
 - `index.html`, `estilos.css`, `portfolio.js`: web del portfolio.
 - `ilustraciones/` y `fonts/`: imágenes WebP de la portada y fuentes locales. Consulta [la procedencia de los recursos](ASSET-PROVENANCE.md).
-- `products.mjs` y `brief.js`: generación de las nueve fichas y preparación del correo de contacto.
+- `products.mjs` y `brief.js`: generación de las diez fichas y preparación del correo de contacto.
 - `proyectos/`: portadas y casos de estudio de El Estanque Azul, Tinyspace y Skullscape
 - `docs/images/`: capturas para la documentación.
 - `build.mjs`, `netlify.toml`: construcción y publicación.

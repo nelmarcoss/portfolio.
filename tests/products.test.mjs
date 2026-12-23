@@ -17,12 +17,22 @@ test("las fichas conservan marca, traducción, navegación y contacto sin JavaSc
   const folder = join(cwd, "dist", "proyectos");
   const home = await readFile(source("index.html"), "utf8");
   const names = await readdir(folder);
-  assert.equal(names.length, 9);
+  assert.equal(names.length, 10);
   const demos = new Set(["agenda", "amano", "apunto", "estancia", "platto", "puntual", "tramo"]);
   for (const name of names) {
     const page = await readFile(join(folder, name, "index.html"), "utf8");
     const title = page.match(/<title>(.+?)<\/title>/)[1];
-    const label = name === "agenda" ? "Agenda" : name;
+    const label = ({ agenda: "Agenda", distrito: "Distrito" })[name] ?? name;
+    if (name === "distrito") {
+      assert.ok(page.includes('href="https://distrito.nmclabs.dev/" target="_blank" rel="noopener noreferrer">Jugar</a>'));
+      assert.ok(page.includes('data-product="Distrito"'));
+      assert.ok(page.includes('/proyectos/marcas/distrito.svg'));
+      for (const mode of ["light", "dark"]) assert.ok(page.includes('/proyectos/distrito-brand-' + mode + '.webp'));
+      const blocks = page.split('<section class="request-box"')[0];
+      const details = [...blocks.matchAll(/<(?:strong|h1|p)>([^<]+)<\//g)].map(match => match[1]);
+      details.push(page.match(/<div class="product-update"><strong>.+?<\/strong>(.+?)<\/div>/)[1]);
+      for (const text of details) assert.ok(dictionary[text], text);
+    }
     assert.ok(dictionary[title]?.startsWith(label + " · "), title);
     assert.match(page, /<a [^>]*class="sheet-brand"[^>]*translate="no"/);
     assert.ok(page.includes(`href="/#${name}-titulo"`), name);
