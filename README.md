@@ -21,7 +21,7 @@ Mi espacio para desarrollar aplicaciones, explorar ideas y compartir mi evoluci�
 
 ## Qué incluye
 
-La galería reúne 14 proyectos. Puedes elegir entre cuadrícula y lista, filtrar por categoría y desplegar cada tarjeta para conocer su historia. Las ilustraciones enlazan con las webs. El enlace «Ver ficha» lleva a la presentación de cada producto y, cuando existe, a su demo.
+La galería reúne 14 proyectos. Puedes elegir entre cuadrícula y lista, filtrar por categoría y desplegar cada tarjeta para conocer su historia. Las ilustraciones enlazan con las webs. Los nombres con flecha llevan a la presentación del producto o a la historia del rediseño. Cada tarjeta ofrece un acceso directo a la demo pública si existe o a la web actual. Los originales siguen disponibles en «Antes y después».
 
 - **Aplicaciones** para cartas digitales (platto), reservas (puntual), inventario (amano), talleres (apunto), alojamientos (estancia), patrimonio (atlas) y envíos (tramo).
 - **Herramientas** de sistemas (nodo) y asistencia técnica (Agenda), junto con los proyectos interactivos GTA VI y 29N.
@@ -46,7 +46,7 @@ La aplicación se puede instalar en móvil y escritorio. Permite trabajar sin co
 
 ## Alcance y límites
 
-Es un portfolio público. Las capturas y la demo de Agenda usan datos ficticios. Los espacios personales de Agenda, atlas y tramo son privados. La nueva granja, Tinyspace y Skullscape se pueden visitar; sus repositorios son privados. El contacto abre la aplicación de correo del visitante.
+Es un portfolio público. Las capturas y la demo de Agenda usan datos ficticios. Los espacios personales de Agenda y atlas son privados. La nueva granja, Tinyspace y Skullscape se pueden visitar; sus repositorios son privados. El contacto abre la aplicación de correo del visitante.
 
 ## Tecnología
 

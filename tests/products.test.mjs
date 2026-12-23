@@ -18,6 +18,7 @@ test("las fichas conservan marca, traducción, navegación y contacto sin JavaSc
   const home = await readFile(source("index.html"), "utf8");
   const names = await readdir(folder);
   assert.equal(names.length, 9);
+  const demos = new Set(["agenda", "amano", "apunto", "estancia", "platto", "puntual", "tramo"]);
   for (const name of names) {
     const page = await readFile(join(folder, name, "index.html"), "utf8");
     const title = page.match(/<title>(.+?)<\/title>/)[1];
@@ -25,7 +26,12 @@ test("las fichas conservan marca, traducción, navegación y contacto sin JavaSc
     assert.ok(dictionary[title]?.startsWith(label + " · "), title);
     assert.match(page, /<a [^>]*class="sheet-brand"[^>]*translate="no"/);
     assert.ok(page.includes(`href="/#${name}-titulo"`), name);
-    assert.ok(home.includes(`id="${name}-titulo"`), name);
+    const card = home.split(`aria-labelledby="${name}-titulo">`)[1]?.split("</article>")[0];
+    assert.ok(card, name);
+    assert.ok(card.includes(`href="/proyectos/${name}/"`), name);
+    const action = card.match(/class="project-action" href="([^"]+)"/)[1];
+    assert.equal(action, page.match(/class="button" href="([^"]+)"/)[1], name);
+    assert.equal(new URL(action).pathname.startsWith("/demo"), demos.has(name), name);
     assert.match(page, /<a href="mailto:info@nmclabs.dev">info@nmclabs.dev<\/a>/);
     assert.match(page, /<form [^>]*hidden>/);
     assert.match(page, /<p id="request-instructions" hidden>/);

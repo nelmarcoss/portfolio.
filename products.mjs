@@ -68,7 +68,7 @@ const products = [
   ],
   [
     "tramo",
-    "/demo",
+    "/demo/",
     "Envíos y paquetería",
     "Una vista de tus envíos",
     "Abre un envío de ejemplo, sigue sus paradas en el mapa y localiza los paquetes que necesitan atención.",
