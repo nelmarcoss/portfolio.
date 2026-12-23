@@ -78,6 +78,18 @@ const products = [
     "Filtra por transportista o incidencia y consulta las entregas completadas."
   ],
   [
+    "agenda",
+    "/demo",
+    "Soporte técnico",
+    "¿Cómo lo resolví la última vez?",
+    "Prueba una jornada de soporte con datos ficticios. Añade una actuación a la visita en curso, deja un mantenimiento para otro día y busca «VPN» para ver dónde se repitió la incidencia.",
+    "Intervenciones y tiempos en paralelo",
+    "Tareas y calendario de mantenimiento",
+    "Historial y estadísticas por cliente",
+    "Inicio se adapta a tu jornada. Cuando completas la última tarea, las intervenciones del día ganan espacio y puedes crear otra tarea desde la cabecera. El buscador también responde más rápido en históricos largos.",
+    "Agenda"
+  ],
+  [
     "nodo",
     "/",
     "Herramientas de sistemas",
@@ -90,21 +102,21 @@ const products = [
   ]
 ];
 
-for (const [name, route, sector, title, lead, first, second, third, change] of products) {
+for (const [name, route, sector, title, lead, first, second, third, change, label = name] of products) {
   const demo = route !== "/";
   const folder = `dist/proyectos/${name}`;
   await mkdir(folder, {recursive:true});
   await writeFile(folder + "/index.html", `<!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${name} · ${sector} | NMC Labs</title><meta name="description" content="${lead}"><meta name="robots" content="noindex,follow">
+<title>${label} · ${sector} | NMC Labs</title><meta name="description" content="${lead}"><meta name="robots" content="noindex,follow">
 <link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/estilos.css?v=20261213">
 <script type="module" src="/system-language-init.mjs"></script><script defer src="/brief.js"></script></head>
-<body><header class="header wrap"><a class="sheet-brand" href="/"><img src="/proyectos/marcas/${name}.svg" alt="" width="34" height="34">${name}</a>
+<body><header class="header wrap"><a class="sheet-brand" href="/"><img src="/proyectos/marcas/${name}.svg" alt="" width="34" height="34">${label}</a>
 <a class="sheet-back" href="/#${name}-titulo">Volver al portfolio</a></header>
 <main class="wrap"><section class="product-intro"><div><strong>${sector}</strong><h1>${title}</h1><p>${lead}</p>
 <a class="button" href="https://${name}.nmclabs.dev${route}" target="_blank" rel="noopener noreferrer">${demo ? "Probar la demo":"Abrir la web"}</a>
 <a class="product-more" href="#propuesta">Preparar una propuesta</a></div>
-<picture><source media="(prefers-color-scheme: dark)" srcset="/proyectos/${name}-brand-dark.webp"><img src="/proyectos/${name}-brand-light.webp" alt="${name}"></picture></section>
+<picture><source media="(prefers-color-scheme: dark)" srcset="/proyectos/${name}-brand-dark.webp"><img src="/proyectos/${name}-brand-light.webp" alt="${label}"></picture></section>
 <div class="product-points">${[first,second,third].map((item,i)=>`<div><small>0${i+1}</small><strong>${item}</strong></div>`).join("")}</div>
 <div class="product-update"><strong>Última mejora</strong>${change}</div>
 <section class="request-box" id="propuesta"><div><h2>Cuéntame qué necesitas</h2>
