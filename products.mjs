@@ -105,26 +105,77 @@ const products = [
 for (const [name, route, sector, title, lead, first, second, third, change, label = name] of products) {
   const demo = route !== "/";
   const folder = `dist/proyectos/${name}`;
-  await mkdir(folder, {recursive:true});
-  await writeFile(folder + "/index.html", `<!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${label} · ${sector} | NMC Labs</title><meta name="description" content="${lead}"><meta name="robots" content="noindex,follow">
-<link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/estilos.css?v=20261213">
-<script type="module" src="/system-language-init.mjs"></script><script defer src="/brief.js"></script></head>
-<body><header class="header wrap"><a class="sheet-brand" href="/"><img src="/proyectos/marcas/${name}.svg" alt="" width="34" height="34">${label}</a>
-<a class="sheet-back" href="/#${name}-titulo">Volver al portfolio</a></header>
-<main class="wrap"><section class="product-intro"><div><strong>${sector}</strong><h1>${title}</h1><p>${lead}</p>
-<a class="button" href="https://${name}.nmclabs.dev${route}" target="_blank" rel="noopener noreferrer">${demo ? "Probar la demo":"Abrir la web"}</a>
-<a class="product-more" href="#propuesta">Preparar una propuesta</a></div>
-<picture><source media="(prefers-color-scheme: dark)" srcset="/proyectos/${name}-brand-dark.webp"><img src="/proyectos/${name}-brand-light.webp" alt="${label}"></picture></section>
-<div class="product-points">${[first,second,third].map((item,i)=>`<div><small>0${i+1}</small><strong>${item}</strong></div>`).join("")}</div>
-<div class="product-update"><strong>Última mejora</strong>${change}</div>
-<section class="request-box" id="propuesta"><div><h2>Cuéntame qué necesitas</h2>
-<p>Elige el alcance y prepara un correo para solicitar una propuesta. Podrás revisarlo antes de enviarlo.</p>
-${demo ? "<p>Preparado para probar con datos ficticios. El despliegue para tu negocio se valora por separado.</p>":""}
-<a href="mailto:info@nmclabs.dev">info@nmclabs.dev</a></div>
-<form data-product="${name}"><label>Tipo de proyecto<select name="scope"><option value="brand">Adaptar a mi marca</option><option value="integration">Conectar con otro sistema</option><option value="custom">Desarrollar una solución a medida</option></select></label>
-<label>Necesidades del proyecto<textarea maxlength="480" name="brief"></textarea></label>
-<button class="button" type="submit">Preparar correo</button></form></section></main>
-<footer class="wrap"><a href="/">NMC Labs</a> · <a href="/estado/">Estado de las webs</a></footer></body></html>`);
+  const points = [first, second, third].map((item, index) =>
+    `<div><small>0${index + 1}</small><strong>${item}</strong></div>`
+  ).join("\n      ");
+
+  await mkdir(folder, { recursive: true });
+  await writeFile(`${folder}/index.html`, `<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>${label} · ${sector} | NMC Labs</title>
+  <meta name="description" content="${lead}">
+  <meta name="robots" content="noindex,follow">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/estilos.css?v=20261223">
+  <script type="module" src="/system-language-init.mjs"></script>
+  <script defer src="/brief.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="header wrap">
+    <a class="sheet-brand" href="/" translate="no">
+      <img src="/proyectos/marcas/${name}.svg" alt="" width="34" height="34">${label}
+    </a>
+    <a class="sheet-back" href="/#${name}-titulo">Volver al portfolio</a>
+  </header>
+  <main class="wrap" id="contenido">
+    <section class="product-intro">
+      <div>
+        <strong>${sector}</strong>
+        <h1>${title}</h1>
+        <p>${lead}</p>
+        <a class="button" href="https://${name}.nmclabs.dev${route}" target="_blank" rel="noopener noreferrer">${demo ? "Probar la demo" : "Abrir la web"}</a>
+        <a class="product-more" href="#propuesta">Preparar una propuesta</a>
+      </div>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="/proyectos/${name}-brand-dark.webp">
+        <img src="/proyectos/${name}-brand-light.webp" width="1200" height="750" alt="${label}" translate="no">
+      </picture>
+    </section>
+    <div class="product-points">
+      ${points}
+    </div>
+    <div class="product-update"><strong>Última mejora</strong>${change}</div>
+    <section class="request-box" id="propuesta">
+      <div>
+        <h2>Cuéntame qué necesitas</h2>
+        <p id="request-instructions" hidden>Elige el alcance y prepara un correo para solicitar una propuesta. Podrás revisarlo antes de enviarlo.</p>
+        ${demo ? "<p>Preparado para probar con datos ficticios. El despliegue para tu negocio se valora por separado.</p>" : ""}
+        <a href="mailto:info@nmclabs.dev">info@nmclabs.dev</a>
+      </div>
+      <form data-product="${label}" aria-describedby="request-instructions" hidden>
+        <label>Tipo de proyecto
+          <select name="scope">
+            <option value="brand">Adaptar a mi marca</option>
+            <option value="integration">Conectar con otro sistema</option>
+            <option value="custom">Desarrollar una solución a medida</option>
+          </select>
+        </label>
+        <label>Necesidades del proyecto
+          <textarea maxlength="480" name="brief"></textarea>
+        </label>
+        <button class="button" type="submit">Preparar correo</button>
+      </form>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a href="/">NMC Labs</a> · <a href="/estado/">Estado de las webs</a>
+  </footer>
+</body>
+</html>
+`);
 }

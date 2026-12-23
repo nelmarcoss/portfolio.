@@ -26,7 +26,7 @@ async function status() {
   }).format(new Date());
   return `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Estado de las webs · NMC Labs</title><meta name="robots" content="noindex,follow">
-  <link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/estilos.css?v=20261213">
+  <link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/estilos.css?v=20261223">
   <script type="module" src="/system-language-init.mjs"></script></head><body>
   <header class="header wrap"><a class="sheet-brand" href="/">NMC Labs</a><a class="sheet-back" href="/">Volver al portfolio</a></header>
   <main class="wrap uptime"><h1>Estado de las webs</h1>

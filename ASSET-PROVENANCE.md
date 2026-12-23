@@ -23,3 +23,9 @@
 - 24/11/2026: nodo, amano y apunto comparten la composición de atlas y el resto de proyectos: categoría, marca, titular, funciones y tarjeta de producto. Las tres portadas se regeneran con `node scripts/build-project-covers.mjs nodo amano apunto`; nodo conserva contraseñas, DNS y rack.
 
 - Agenda · Las dos portadas WebP de 1200 × 750 muestran la pantalla de Inicio de la demo con datos ficticios y los temas claro y oscuro del sistema.
+
+## Galería y presentación
+
+- Las ilustraciones de `ilustraciones/` se generaron con IA para el portfolio y se optimizaron en WebP. La imagen del ordenador se sirve en dos tamaños. Las miniaturas en tinta se integran sobre fondos de color mediante CSS. Las capturas y portadas de producto se conservan dentro de las fichas y los desplegables.
+- Las fuentes locales DM Sans (variable) y Newsreader (cursiva, peso 450 y tamaño óptico 72) proceden de los paquetes de Fontsource para alfabeto latino. Los archivos de licencia SIL Open Font License 1.1 se incluyen en `fonts/`.
+- Las vistas previas de la web y de la documentación se capturaron en Chromium con la interfaz en español.

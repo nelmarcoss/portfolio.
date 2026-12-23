@@ -16,7 +16,7 @@ test('does not access browser APIs during server rendering', () => {
 test('includes reviewed interface copy without renaming product brands', () => {
   assert.equal(dictionary['Saltar al contenido'], 'Skip to content');
   assert.equal(dictionary['Privacidad'], 'Privacy');
-  for (const name of ['amano','platto','atlas','tramo','puntual','NMC Labs']) assert.equal(Object.hasOwn(dictionary, name), false);
+  for (const name of ['amano','platto','atlas','tramo','puntual','NMC Labs','Agenda','nodo','estancia','apunto']) assert.equal(Object.hasOwn(dictionary, name), false);
   for(const [source,translated] of Object.entries(dictionary)) {
     assert.equal(typeof translated, 'string', source);
     assert.ok(translated.trim(), source);

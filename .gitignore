@@ -16,5 +16,4 @@ test-results/
 *.jks
 !.env.example
 
-node_modules/
 proyectos/cover-variants/

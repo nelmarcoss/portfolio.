@@ -13,7 +13,7 @@
   </picture>
 </a>
 
-[Vista clara](https://nmclabs.dev/profile-preview-light.png) · [Vista oscura](https://nmclabs.dev/profile-preview-dark.png) · [Vista móvil](https://nmclabs.dev/proyectos/readme/portfolio/0016885a0e43-mobile.png)
+[Vista clara](https://nmclabs.dev/profile-preview-light.png) · [Vista oscura](https://nmclabs.dev/profile-preview-dark.png) · [Vista móvil](https://nmclabs.dev/proyectos/readme/portfolio/b26872915857-mobile.png)
 
 ## Qué es
 
@@ -21,19 +21,14 @@ Mi espacio para desarrollar aplicaciones, explorar ideas y compartir mi evoluci�
 
 ## Qué incluye
 
-- platto, puntual, amano, estancia, apunto, atlas y tramo como proyectos destacados, con año y contexto.
-- [Agenda](https://nmclabs.dev/proyectos/agenda/) reúne el registro de intervenciones, los mantenimientos y el historial de cada cliente. [Probar la demo](https://agenda.nmclabs.dev/demo).
-- nodo se presenta en la sección Herramientas, junto a los proyectos interactivos, separado de las soluciones de negocio. Incluye 100 herramientas de sistemas con DNS público bajo autorización, diagnósticos e informes de correo, redes y VLAN, logs, revisión de configuraciones, soporte, accesos individuales, copias, scripts, archivos y datos. Cada herramienta tiene página propia, guía y acceso directo. Buscador, seis áreas en la navegación superior, editor de racks 2D, procesos aislados y portadas adaptadas al sistema.
-- apunto: talleres de coches y motos con citas, recepción, presupuestos y adicionales, planificación de recursos, piezas, historial, cobro presencial, resguardo y mantenimiento. Demo local con avisos e importes simulados.
-- estancia: reservas, cantidad de alojamientos, galerías etiquetadas, temporadas, check-in e incidencias del huésped e informes; correos en vista previa y conexiones con canales como implantación a preparar.
-- amano: inventario de equipos de empresa, custodia, préstamos, mantenimiento y etiquetas QR en una demo completa.
-- Puntual: presentación comercial y demo conectada de reservas y agenda para barberías y peluquerías.
-- GTA VI · Cuenta atrás conserva la espera original con simulación histórica, portada de paisajes, recuerdos descargables y cronología regional; PC figura por confirmar. GTA VI y 29N son herramientas de actualidad. El especial electoral reúne sondeos con fuentes, candidaturas, cuatro elecciones, provincias y pactómetro.
-- Originales de SkullScape (2023), tinyspace (2022) y El Estanque Azul (2021).
-- La nueva granja, Tinyspace y Skullscape (2026), junto a sus originales y con sus casos de estudio.
-- Portadas comerciales de marca, sin puntos decorativos: carta, patrimonio, ruta, agenda, mobiliario, granja, auriculares y actualidad.
-- Botones de proyecto unificados: mismo cuadro, color y tamaño en destacados, actualidad y evolución.
-- Diseño adaptable, tema automático y navegación por teclado.
+La galería reúne 14 proyectos. Puedes elegir entre cuadrícula y lista, filtrar por categoría y desplegar cada tarjeta para conocer su historia. Las ilustraciones enlazan con las webs. El enlace «Ver ficha» lleva a la presentación de cada producto y, cuando existe, a su demo.
+
+- **Aplicaciones** para cartas digitales (platto), reservas (puntual), inventario (amano), talleres (apunto), alojamientos (estancia), patrimonio (atlas) y envíos (tramo).
+- **Herramientas** de sistemas (nodo) y asistencia técnica (Agenda), junto con los proyectos interactivos GTA VI y 29N.
+- **Rediseños** de Tinyspace, El Estanque Azul y Skullscape, con las dos versiones de cada web y sus casos de estudio.
+- [Estado de las webs](https://nmclabs.dev/estado/) con la disponibilidad de las portadas públicas.
+
+Sin JavaScript se muestran todos los proyectos, las fichas y los enlaces de contacto. Los filtros y el formulario para preparar el correo se activan al cargar sus scripts. La web sigue las preferencias del sistema para el modo oscuro y la reducción de movimiento.
 
 ## Agenda · Intervenciones y soporte técnico
 
@@ -60,8 +55,8 @@ HTML, CSS y JavaScript sin dependencias de ejecución. Node.js 26.13.1 LTS para 
 ## Desarrollo y comprobación
 
 ```sh
-node --check portfolio.js
-node build.mjs
+npm test
+npm run build
 ```
 
 El contenido principal permanece accesible sin JavaScript. Los scripts añaden la adaptación al idioma del navegador y las mejoras de interacción.
@@ -75,6 +70,8 @@ Netlify construye `main` con `node build.mjs` y publica `dist/`. Dominio: https:
 ## Estructura
 
 - `index.html`, `estilos.css`, `portfolio.js`: web del portfolio.
+- `ilustraciones/` y `fonts/`: imágenes WebP de la portada y fuentes locales. Consulta [la procedencia de los recursos](ASSET-PROVENANCE.md).
+- `products.mjs` y `brief.js`: generación de las nueve fichas y preparación del correo de contacto.
 - `proyectos/`: portadas y casos de estudio de El Estanque Azul, Tinyspace y Skullscape
 - `docs/images/`: capturas para la documentación.
 - `build.mjs`, `netlify.toml`: construcción y publicación.
@@ -85,17 +82,15 @@ Creado por **Nel**, detrás de [NMC Labs](https://nmclabs.dev/). [Perfil de GitH
 
 Contacto público: [info@nmclabs.dev](mailto:info@nmclabs.dev).
 
-Las tarjetas de Agenda, platto, atlas, tramo, GTA VI y 29N explican la idea, el reto y la decisión de diseño de cada proyecto en un desplegable cerrado al entrar.
-
 ## Idioma del sistema
 
 La interfaz detecta los idiomas preferidos del navegador: español o inglés, con inglés como alternativa si no hay coincidencia. La traducción se incluye en los archivos de la web, sin servicios externos. Los valores de formularios y los registros no se modifican. Las URL, los datos guardados y la versión española para buscadores se mantienen.
 
 ## Portadas según el sistema
 
-Las 14 portadas de proyectos comparten una composición de marca y producto, con ilustraciones independientes para modo claro y oscuro. `<picture>` selecciona la variante del sistema y responde a cambios de apariencia. Los proyectos originales conservan sus capturas reales dentro del mismo marco.
+Las imágenes dentro de las fichas y los desplegables de la galería tienen variantes para modo claro y oscuro. `<picture>` selecciona la variante del sistema y responde a cambios de apariencia. Los proyectos originales conservan sus capturas reales dentro del mismo marco.
 
-Para regenerarlas: `npm ci`, `npm run covers` y `npm run build`. Los archivos finales se versionan para no regenerar imágenes durante cada despliegue.
+Para regenerar las portadas que prepara `scripts/build-project-covers.mjs` (independientes de las ilustraciones de la galería), ejecuta `npm ci`, `npm run covers` y `npm run build`. Los archivos finales se versionan para no regenerar imágenes durante cada despliegue.
 
 ## Entorno de desarrollo
 
