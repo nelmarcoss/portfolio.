@@ -31,17 +31,19 @@ La galería reúne 15 proyectos. Puedes elegir entre cuadrícula y lista, filtra
 
 Sin JavaScript se muestran todos los proyectos, las fichas y los enlaces de contacto. Los filtros y el formulario para preparar el correo se activan al cargar sus scripts. La web sigue las preferencias del sistema para el modo oscuro y la reducción de movimiento.
 
-## Distrito 0.6 · Simulador urbano
+## Distrito 0.7 · Simulador urbano
 
 [Ver ficha](https://nmclabs.dev/proyectos/distrito/) · [Jugar a Distrito](https://distrito.nmclabs.dev/)
 
 <a href="https://distrito.nmclabs.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://nmclabs.dev/proyectos/distrito-brand-dark.webp"><img src="https://nmclabs.dev/proyectos/distrito-brand-light.webp" width="1200" height="750" alt="Vista de la ciudad y sus barrios en Distrito"></picture></a>
 
-Elige un mapa y ponle nombre, escudo y bandera a tu municipio. Puedes construirlo a tu ritmo o ver cómo llegan las primeras familias en el [modo autónomo](https://distrito.nmclabs.dev/?modo=autonomo). Por defecto, cada 24 horas avanza un mes.
+Al abrir Distrito, tienes una única ciudad que crece sola. A la primera casa llegan dos vecinos. Poco a poco se abren calles, comercios y nuevos barrios. Por defecto, cada 24 horas avanza un mes.
+
+En la versión 0.7 he renovado el mapa y los controles. Toca el nombre de tu ciudad para cambiarlo y personalizar su escudo y su bandera.
 
 En **La plaza**, la red vecinal ficticia del juego, puedes conocer a quien pide un parque cerca de casa. Abre su ficha, revisa sus gastos y compara su barrio con los demás. Desde el pleno puedes negociar pactos y someter a votación propuestas de servicios públicos.
 
-Juega como invitado con tus partidas en el navegador o guarda copias en la nube. Tu clave privada de Distrito te permite recuperarlas en otro navegador. También puedes exportar e importar una partida en un archivo.
+Tu ciudad se guarda automáticamente en el navegador. También puedes descargar una copia o guardarla en la nube y seguir jugando en otro navegador con tu clave privada de Distrito.
 
 ## Agenda · Intervenciones y soporte técnico
 

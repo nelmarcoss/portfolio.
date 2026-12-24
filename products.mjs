@@ -104,12 +104,12 @@ const products = [
     "distrito",
     "/",
     "Simulador urbano",
-    "De la plaza al pleno",
-    "Funda una ciudad con nombre y escudo propios. Compara barrios, escucha a los vecinos y lleva al pleno una propuesta para mejorar los servicios públicos.",
+    "De la primera casa al pleno",
+    "Tu ciudad empieza con dos vecinos y crece sola, calle a calle. Sigue a una familia y decide qué servicios necesita su barrio.",
     "Economía doméstica",
     "Pactos y referéndums",
     "La plaza, red vecinal ficticia",
-    "En Distrito 0.6 puedes jugar como invitado o guardar copias en la nube y retomar tu partida en otro navegador con tu clave privada de Distrito.",
+    "En Distrito 0.7 he renovado el mapa y los controles. Puedes cambiar el nombre de tu ciudad y guardarla en la nube para seguir jugando en otro navegador con tu clave privada.",
     "Distrito"
   ]
 ];
