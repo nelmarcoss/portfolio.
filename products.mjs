@@ -104,12 +104,12 @@ const products = [
     "distrito",
     "/",
     "Simulador urbano",
-    "Una ciudad que crece sola",
-    "Toma las riendas de la alcaldía. Decide cómo afrontar una huelga o la falta de vivienda y lee en el diario qué les ha pasado a los vecinos. También puedes construir cada barrio a tu manera.",
-    "Tres mapas con climas distintos",
-    "Amanecer y ocaso según tu zona",
-    "Decisiones y periódico diario",
-    "Cada 24 horas avanza un mes y la luz sigue tu hora local. Si pasas tres días fuera, al volver verás qué ha cambiado en tres meses y qué decisiones siguen pendientes.",
+    "De la plaza al pleno",
+    "Funda una ciudad con nombre y escudo propios. Compara barrios, escucha a los vecinos y lleva al pleno una propuesta para mejorar los servicios públicos.",
+    "Economía doméstica",
+    "Pactos y referéndums",
+    "La plaza, red vecinal ficticia",
+    "En Distrito 0.6 puedes jugar como invitado o guardar copias en la nube y retomar tu partida en otro navegador con tu clave privada de Distrito.",
     "Distrito"
   ]
 ];

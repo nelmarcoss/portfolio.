@@ -31,15 +31,17 @@ La galería reúne 15 proyectos. Puedes elegir entre cuadrícula y lista, filtra
 
 Sin JavaScript se muestran todos los proyectos, las fichas y los enlaces de contacto. Los filtros y el formulario para preparar el correo se activan al cargar sus scripts. La web sigue las preferencias del sistema para el modo oscuro y la reducción de movimiento.
 
-## Distrito · Simulador urbano
+## Distrito 0.6 · Simulador urbano
 
 [Ver ficha](https://nmclabs.dev/proyectos/distrito/) · [Jugar a Distrito](https://distrito.nmclabs.dev/)
 
-<a href="https://distrito.nmclabs.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://nmclabs.dev/proyectos/distrito-brand-dark.webp"><img src="https://nmclabs.dev/proyectos/distrito-brand-light.webp" width="1200" height="750" alt="Puerto Alba con torres, autobuses y un puente hacia el nuevo barrio"></picture></a>
+<a href="https://distrito.nmclabs.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://nmclabs.dev/proyectos/distrito-brand-dark.webp"><img src="https://nmclabs.dev/proyectos/distrito-brand-light.webp" width="1200" height="750" alt="Vista de la ciudad y sus barrios en Distrito"></picture></a>
 
-Elige entre Puerto Alba, Río Claro y Bahía Norte. En el [modo autónomo](https://distrito.nmclabs.dev/?modo=autonomo) empiezas con el ayuntamiento y ves cómo llegan las primeras familias. La luz sigue la hora local. Cada 24 horas avanza un mes. Resuelve los asuntos de la alcaldía o elige la política que se aplicará si vence el plazo. Al volver verás el balance de tu ausencia y podrás leer el diario de la ciudad.
+Elige un mapa y ponle nombre, escudo y bandera a tu municipio. Puedes construirlo a tu ritmo o ver cómo llegan las primeras familias en el [modo autónomo](https://distrito.nmclabs.dev/?modo=autonomo). Por defecto, cada 24 horas avanza un mes.
 
-Cada mapa guarda dos partidas en el navegador, una autónoma y otra en modo Construir. Para continuar en otro dispositivo, exporta la partida desde el juego e importa allí el archivo.
+En **La plaza**, la red vecinal ficticia del juego, puedes conocer a quien pide un parque cerca de casa. Abre su ficha, revisa sus gastos y compara su barrio con los demás. Desde el pleno puedes negociar pactos y someter a votación propuestas de servicios públicos.
+
+Juega como invitado con tus partidas en el navegador o guarda copias en la nube. Tu clave privada de Distrito te permite recuperarlas en otro navegador. También puedes exportar e importar una partida en un archivo.
 
 ## Agenda · Intervenciones y soporte técnico
 
