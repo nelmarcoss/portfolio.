@@ -404,7 +404,7 @@ export default {
   "Trabajo como técnico de sistemas. Creé Agenda para poder consultar cómo resolví una incidencia la última vez que visité a un cliente, sin tener que repasar meses de notas.": "I work as an IT technician. I built Agenda so I could look up how I solved a problem on my last visit to a client without having to sift through months of notes.",
   "En NMC Labs pruebo nuevas ideas, exploro la automatización y la inteligencia artificial, y comparto lo que aprendo. También guardo mis primeras webs para que puedas ver cómo han cambiado desde 2021.": "At NMC Labs I try out new ideas, explore automation and AI, and share what I learn. I also keep my earliest sites online so you can see how they’ve changed since 2021.",
   "¿Hablamos?": "Let’s talk.",
-  "Volver arriba ↑": "Back to top ↑",
+  "Destacados": "Featured",
   "GitHub (pestaña nueva)": "GitHub (new tab)",
   "LinkedIn (pestaña nueva)": "LinkedIn (new tab)",
   "amano · Inventario de empresa | NMC Labs": "amano · Business inventory | NMC Labs",

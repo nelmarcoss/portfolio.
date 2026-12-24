@@ -58,7 +58,9 @@ test('Distrito se puede filtrar, abrir y jugar desde la galería en ambos idioma
   const section = html.split('<div class="gallery">')[1].split('</section>\n      <section class="about')[0];
   const cards = values(section, /<article class="project"[^>]+aria-labelledby="([^"]+)"/g);
   assert.equal(cards.length, 15);
-  assert.equal(cards.at(-1), 'distrito-titulo');
+  assert.deepEqual(cards.slice(0, 3), ['platto-titulo', 'distrito-titulo', 'agenda-titulo']);
+  assert.deepEqual(values(section, /<h3 class="gallery-heading">([^<]+)/g), ['Destacados', 'Aplicaciones', 'Herramientas', 'Rediseños']);
+  assert.doesNotMatch(html, /Volver arriba/);
   const card = section.match(/<article class="project" data-group="games" aria-labelledby="distrito-titulo">([\s\S]*?)<\/article>/)[1];
   assert.ok(html.includes('data-filter="games" aria-pressed="false">Juegos</button>'));
   assert.equal(dictionary.Juegos, 'Games');

@@ -4,6 +4,7 @@ if (year) year.textContent = String(new Date().getFullYear());
 const gallery = document.querySelector('.gallery');
 if (gallery) {
   const projects = [...gallery.querySelectorAll('.project')];
+  const headings = gallery.querySelectorAll('.gallery-heading');
   const count = document.querySelector('.toolbar sup');
 
   function controls(selector, onSelect) {
@@ -25,6 +26,7 @@ if (gallery) {
   }
 
   const showAll = controls('.filters', ({ filter }) => {
+    for (const heading of headings) heading.hidden = filter !== 'all';
     for (const project of projects) {
       project.hidden = filter !== 'all' && project.dataset.group !== filter;
     }
