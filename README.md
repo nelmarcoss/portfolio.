@@ -31,15 +31,15 @@ La galería reúne 15 proyectos. Puedes elegir entre cuadrícula y lista, filtra
 
 Sin JavaScript se muestran todos los proyectos, las fichas y los enlaces de contacto. Los filtros y el formulario para preparar el correo se activan al cargar sus scripts. La web sigue las preferencias del sistema para el modo oscuro y la reducción de movimiento.
 
-## Distrito · Juego de simulación urbana
+## Distrito · Simulador urbano
 
 [Ver ficha](https://nmclabs.dev/proyectos/distrito/) · [Jugar a Distrito](https://distrito.nmclabs.dev/)
 
-<a href="https://distrito.nmclabs.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://nmclabs.dev/proyectos/distrito-brand-dark.webp"><img src="https://nmclabs.dev/proyectos/distrito-brand-light.webp" width="1200" height="750" alt="Vista isométrica de Distrito con calles, viviendas y parques junto al agua"></picture></a>
+<a href="https://distrito.nmclabs.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://nmclabs.dev/proyectos/distrito-brand-dark.webp"><img src="https://nmclabs.dev/proyectos/distrito-brand-light.webp" width="1200" height="750" alt="Puerto Alba con torres, autobuses y un puente hacia el nuevo barrio"></picture></a>
 
-Elige entre Puerto Alba, Río Claro y Bahía Norte. Cada mapa tiene su propio clima. Conecta barrios, abre una escuela o construye un puente y comprueba cómo afecta a los vecinos. Puedes seguir a una persona en el mapa, observar el tráfico de día y de noche y volver a su ficha cuando pasen los meses.
+Elige entre Puerto Alba, Río Claro y Bahía Norte. En el [modo autónomo](https://distrito.nmclabs.dev/?modo=autonomo) empiezas con el ayuntamiento y ves cómo llegan las primeras familias. La luz sigue la hora local. Un día dura 24 horas y, al volver, la simulación calcula qué ha pasado en tu ausencia. Puedes acelerar el tiempo, seguir a un vecino o ver qué barrios se han conectado en autobús.
 
-La partida de cada mapa se guarda en el navegador. Para continuar en otro dispositivo, exporta la partida desde el juego e importa allí el archivo.
+Cada mapa guarda dos partidas en el navegador, una autónoma y otra en modo Construir. Para continuar en otro dispositivo, exporta la partida desde el juego e importa allí el archivo.
 
 ## Agenda · Intervenciones y soporte técnico
 

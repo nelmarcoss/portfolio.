@@ -103,13 +103,13 @@ const products = [
   [
     "distrito",
     "/",
-    "Juego de simulación urbana",
-    "Tu ciudad, a pie de calle",
-    "Elige un mapa, conecta los barrios con calles y puentes y decide en qué invertir el presupuesto municipal. Sigue a un vecino para ver cómo vive en la ciudad que has construido.",
+    "Simulador urbano",
+    "Una ciudad que crece sola",
+    "Elige un mapa y observa cómo se forman los barrios desde la primera vivienda. Sigue a una familia, recorre las líneas de autobús o abre el modo Construir para trazar tus propias calles.",
     "Tres mapas con climas distintos",
-    "Tráfico de día y de noche",
-    "Familias y vida de barrio",
-    "En Puerto Alba, Río Claro y Bahía Norte puedes observar el tráfico a distintas horas y seguir los trayectos de tus vecinos por el mapa.",
+    "Amanecer y ocaso según tu zona",
+    "Familias, empleo y transporte",
+    "En el modo autónomo, un día dura 24 horas. Al volver, el navegador calcula lo que ha cambiado en tu ausencia. También puedes acelerar y ver un año en unos segundos.",
     "Distrito"
   ]
 ];
