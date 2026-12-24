@@ -104,12 +104,12 @@ const products = [
     "distrito",
     "/",
     "Simulador urbano",
-    "La vida de un barrio",
-    "Una pareja llega a la primera casa. Con el tiempo nacen hijos, se abren calles y los vecinos se mudan. Vuelve en Navidad para ver la plaza iluminada.",
-    "Familias y viviendas",
-    "Mapas de hasta 161 × 161 casillas",
-    "Fiestas según la fecha real",
-    "En Distrito 0.8 tu usuario y contraseña te permiten seguir en la misma ciudad desde otro dispositivo. Puedes consultar quién vive en cada piso y seguir la historia de varias generaciones.",
+    "De la sierra al mar",
+    "Dos vecinos estrenan la primera casa. Mientras el pueblo crece, sigue a la tripulación de un pesquero o descubre qué familias pasan el día en la playa.",
+    "Una comarca de 225 × 225 casillas",
+    "Familias, oficios y mercados",
+    "Autobuses y ferri a la isla",
+    "En Distrito 1.0, una empresa quiere construir junto a la playa. ¿Apruebas un gran hotel, una posada familiar o una reserva natural? Sigue los efectos de tu decisión en el empleo y el consumo de agua.",
     "Distrito"
   ]
 ];
@@ -163,8 +163,8 @@ for (const [name, route, sector, title, lead, first, second, third, change, labe
     </div>
     <div class="product-update"><strong>Última mejora</strong>${change}</div>
     ${name === "distrito" ? `<div class="city-scenes">
-      <figure><img src="/proyectos/readme/distrito-navidad.jpg" width="960" height="540" alt="" loading="lazy"><figcaption>Navidad en la plaza</figcaption></figure>
-      <figure><img src="/proyectos/readme/distrito-jordi.jpg" width="960" height="540" alt="" loading="lazy"><figcaption>Sant Jordi en Cataluña</figcaption></figure>
+      <figure><img src="/proyectos/readme/distrito-puerto.jpg" width="960" height="540" alt="Pesqueros amarrados junto al faro" loading="lazy"><figcaption>Puerto y pesca</figcaption></figure>
+      <figure><img src="/proyectos/readme/distrito-playa.jpg" width="960" height="540" alt="Bañistas y sombrillas junto al puente de la costa" loading="lazy"><figcaption>Costa y turismo</figcaption></figure>
     </div>` : ""}
     <section class="request-box" id="propuesta">
       <div>

@@ -31,19 +31,23 @@ La galería reúne 15 proyectos. Puedes elegir entre cuadrícula y lista, filtra
 
 Sin JavaScript se muestran todos los proyectos, las fichas y los enlaces de contacto. Los filtros y el formulario para preparar el correo se activan al cargar sus scripts. La web sigue las preferencias del sistema para el modo oscuro y la reducción de movimiento.
 
-## Distrito 0.8 · Simulador urbano
+## Distrito 1.0 · Simulador urbano
 
 [Ver ficha](https://nmclabs.dev/proyectos/distrito/) · [Jugar a Distrito](https://distrito.nmclabs.dev/)
 
 <a href="https://distrito.nmclabs.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://nmclabs.dev/proyectos/distrito-brand-dark.webp"><img src="https://nmclabs.dev/proyectos/distrito-brand-light.webp" width="1200" height="750" alt="Vista de la ciudad y sus barrios en Distrito"></picture></a>
 
-Al abrir Distrito, tienes una única ciudad que crece sola. A la primera casa llegan dos vecinos. Poco a poco se abren calles, comercios y nuevos barrios. Por defecto, cada 24 horas avanza un mes.
+Dos vecinos estrenan la primera casa. El pueblo crece solo y las carreteras lo conectan con el puerto, las granjas del valle y el mirador de la sierra. En Distrito 1.0 la bahía, el delta y la isla comparten un mapa de **225 × 225 casillas**.
 
-En la versión 0.8 los nuevos mapas llegan hasta 161 × 161 casillas. Sigue el noviazgo de dos vecinos, averigua dónde se instalan y conoce a sus hijos. El día real del municipio marca las celebraciones, como la Navidad y Sant Jordi.
+Abre **Territorio → Puerto y pesca** y elige una embarcación para conocer a su tripulación, consultar las capturas del día y ver a cuánto se vende el pescado en la lonja. En **Costa y turismo** puedes averiguar quién está en la playa y cómo cambia la afluencia según el clima.
 
-En **La plaza**, la red vecinal ficticia del juego, puedes conocer a quien pide un parque cerca de casa. Abre su ficha, revisa sus gastos y compara su barrio con los demás. Desde el pleno puedes negociar pactos y someter a votación propuestas de servicios públicos.
+| Puerto y pesca | Costa y turismo |
+| --- | --- |
+| ![Pesqueros amarrados junto al faro](https://nmclabs.dev/proyectos/readme/distrito-puerto.jpg) | ![Bañistas y sombrillas junto al puente de la costa](https://nmclabs.dev/proyectos/readme/distrito-playa.jpg) |
 
-Crea una cuenta con usuario y contraseña para seguir en la misma ciudad en otro navegador. En Mi cuenta puedes generar un código de recuperación. Si ya tenías una clave de Distrito, vincúlala al registrarte.
+Cuando el pueblo alcanza los 30 habitantes, llega una propuesta para construir junto a la playa. Desde la alcaldía puedes aprobar un gran hotel, optar por una posada familiar o proteger el terreno como reserva natural. Sigue los efectos de tu decisión en el empleo y el consumo de agua.
+
+En [distrito.nmclabs.dev](https://distrito.nmclabs.dev/) puedes volver a tu ciudad desde otro dispositivo con tu usuario y contraseña. Si ya jugabas antes de la versión 1.0, empezarás en una comarca nueva y podrás descargar tu ciudad anterior.
 
 ## Agenda · Intervenciones y soporte técnico
 
