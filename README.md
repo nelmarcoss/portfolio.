@@ -31,7 +31,7 @@ La galería reúne 15 proyectos. Puedes elegir entre cuadrícula y lista, filtra
 
 Sin JavaScript se muestran todos los proyectos, las fichas y los enlaces de contacto. Los filtros y el formulario para preparar el correo se activan al cargar sus scripts. La web sigue las preferencias del sistema para el modo oscuro y la reducción de movimiento.
 
-## Distrito 0.7 · Simulador urbano
+## Distrito 0.8 · Simulador urbano
 
 [Ver ficha](https://nmclabs.dev/proyectos/distrito/) · [Jugar a Distrito](https://distrito.nmclabs.dev/)
 
@@ -39,11 +39,11 @@ Sin JavaScript se muestran todos los proyectos, las fichas y los enlaces de cont
 
 Al abrir Distrito, tienes una única ciudad que crece sola. A la primera casa llegan dos vecinos. Poco a poco se abren calles, comercios y nuevos barrios. Por defecto, cada 24 horas avanza un mes.
 
-En la versión 0.7 he renovado el mapa y los controles. Toca el nombre de tu ciudad para cambiarlo y personalizar su escudo y su bandera.
+En la versión 0.8 los nuevos mapas llegan hasta 161 × 161 casillas. Sigue el noviazgo de dos vecinos, averigua dónde se instalan y conoce a sus hijos. El día real del municipio marca las celebraciones, como la Navidad y Sant Jordi.
 
 En **La plaza**, la red vecinal ficticia del juego, puedes conocer a quien pide un parque cerca de casa. Abre su ficha, revisa sus gastos y compara su barrio con los demás. Desde el pleno puedes negociar pactos y someter a votación propuestas de servicios públicos.
 
-Tu ciudad se guarda automáticamente en el navegador. También puedes descargar una copia o guardarla en la nube y seguir jugando en otro navegador con tu clave privada de Distrito.
+Crea una cuenta con usuario y contraseña para seguir en la misma ciudad en otro navegador. En Mi cuenta puedes generar un código de recuperación. Si ya tenías una clave de Distrito, vincúlala al registrarte.
 
 ## Agenda · Intervenciones y soporte técnico
 

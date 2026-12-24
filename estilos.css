@@ -263,6 +263,10 @@ p + p { margin-top: 1em; }
 .product-points strong { display: block; font-size: 1.15rem; }
 .product-update { padding: 22px; margin-top: 24px; background: var(--soft); border-radius: 14px; }
 .product-update strong { display: block; margin-bottom: 6px; }
+.city-scenes { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,340px),1fr)); gap: 24px; margin-block: 36px; }
+.city-scenes figure { margin: 0; }
+.city-scenes img { display: block; width: 100%; height: auto; border-radius: 14px; }
+.city-scenes figcaption { margin-top: 12px; font-weight: 600; }
 .request-box, .case-main { border-bottom: 1px solid var(--line); }
 .request-box h2 { margin-bottom: 24px; }
 .request-box a, .case-section a { color: var(--accent); font-weight: 600; display: inline-block; margin-top: 16px; }
