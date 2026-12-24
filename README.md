@@ -31,21 +31,21 @@ La galería reúne 15 proyectos. Puedes elegir entre cuadrícula y lista, filtra
 
 Sin JavaScript se muestran todos los proyectos, las fichas y los enlaces de contacto. Los filtros y el formulario para preparar el correo se activan al cargar sus scripts. La web sigue las preferencias del sistema para el modo oscuro y la reducción de movimiento.
 
-## Distrito 1.0 · Simulador urbano
+## Distrito 1.1 · Simulador urbano
 
 [Ver ficha](https://nmclabs.dev/proyectos/distrito/) · [Jugar a Distrito](https://distrito.nmclabs.dev/)
 
 <a href="https://distrito.nmclabs.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://nmclabs.dev/proyectos/distrito-brand-dark.webp"><img src="https://nmclabs.dev/proyectos/distrito-brand-light.webp" width="1200" height="750" alt="Vista de la ciudad y sus barrios en Distrito"></picture></a>
 
-Dos vecinos estrenan la primera casa. El pueblo crece solo y las carreteras lo conectan con el puerto, las granjas del valle y el mirador de la sierra. En Distrito 1.0 la bahía, el delta y la isla comparten un mapa de **225 × 225 casillas**.
+Todo empieza con una casa y dos vecinos. Pulsa **3D** para recorrer el pueblo, girar la cámara y acercarte al puerto. La luz sigue la hora local del municipio y el terreno usa texturas fotográficas.
 
-Abre **Territorio → Puerto y pesca** y elige una embarcación para conocer a su tripulación, consultar las capturas del día y ver a cuánto se vende el pescado en la lonja. En **Costa y turismo** puedes averiguar quién está en la playa y cómo cambia la afluencia según el clima.
-
-| Puerto y pesca | Costa y turismo |
+| El pueblo | El puerto |
 | --- | --- |
-| ![Pesqueros amarrados junto al faro](https://nmclabs.dev/proyectos/readme/distrito-puerto.jpg) | ![Bañistas y sombrillas junto al puente de la costa](https://nmclabs.dev/proyectos/readme/distrito-playa.jpg) |
+| ![Las calles del pueblo en 3D](https://nmclabs.dev/proyectos/readme/distrito-pueblo3d.jpg) | ![Vista en 3D del puerto pesquero](https://nmclabs.dev/proyectos/readme/distrito-puerto3d.jpg) |
 
-Cuando el pueblo alcanza los 30 habitantes, llega una propuesta para construir junto a la playa. Desde la alcaldía puedes aprobar un gran hotel, optar por una posada familiar o proteger el terreno como reserva natural. Sigue los efectos de tu decisión en el empleo y el consumo de agua.
+En **Territorio → Ciudades comerciales** puedes comparar los precios y las existencias de cuatro municipios simulados. Vega del Cierzo y Peña Alta comercian por carretera. Puerto del Sur y Dos Mares lo hacen por mar. Si das prioridad a una ruta, revisa las operaciones del mes para ver cómo cambian las compras y los gastos de transporte.
+
+De esos mismos municipios llegan visitantes. En la ficha de cada visitante puedes ver su itinerario, cuánto ha gastado y qué lugar recuerda del viaje. Si vuelve, puedes consultar sus estancias anteriores.
 
 En [distrito.nmclabs.dev](https://distrito.nmclabs.dev/) puedes volver a tu ciudad desde otro dispositivo con tu usuario y contraseña. Si ya jugabas antes de la versión 1.0, empezarás en una comarca nueva y podrás descargar tu ciudad anterior.
 

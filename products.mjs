@@ -104,12 +104,12 @@ const products = [
     "distrito",
     "/",
     "Simulador urbano",
-    "De la sierra al mar",
-    "Dos vecinos estrenan la primera casa. Mientras el pueblo crece, sigue a la tripulación de un pesquero o descubre qué familias pasan el día en la playa.",
-    "Una comarca de 225 × 225 casillas",
-    "Familias, oficios y mercados",
-    "Autobuses y ferri a la isla",
-    "En Distrito 1.0, una empresa quiere construir junto a la playa. ¿Apruebas un gran hotel, una posada familiar o una reserva natural? Sigue los efectos de tu decisión en el empleo y el consumo de agua.",
+    "Del pueblo al puerto",
+    "Dos vecinos estrenan la primera casa. Mientras el pueblo crece, recorre sus calles en 3D y vuelve al puerto al atardecer para ver cómo cambia la luz.",
+    "Luz local y texturas fotográficas",
+    "Comercio con cuatro municipios",
+    "Visitantes que recuerdan sus viajes",
+    "En Distrito 1.1 puedes comparar el precio del cereal en Vega del Cierzo y Dos Mares, dar prioridad a una ruta y consultar cuánto cuesta cada envío.",
     "Distrito"
   ]
 ];
@@ -163,8 +163,8 @@ for (const [name, route, sector, title, lead, first, second, third, change, labe
     </div>
     <div class="product-update"><strong>Última mejora</strong>${change}</div>
     ${name === "distrito" ? `<div class="city-scenes">
-      <figure><img src="/proyectos/readme/distrito-puerto.jpg" width="960" height="540" alt="Pesqueros amarrados junto al faro" loading="lazy"><figcaption>Puerto y pesca</figcaption></figure>
-      <figure><img src="/proyectos/readme/distrito-playa.jpg" width="960" height="540" alt="Bañistas y sombrillas junto al puente de la costa" loading="lazy"><figcaption>Costa y turismo</figcaption></figure>
+      <figure><img src="/proyectos/readme/distrito-pueblo3d.jpg" width="960" height="540" alt="Las calles del pueblo en 3D" loading="lazy"><figcaption>El pueblo</figcaption></figure>
+      <figure><img src="/proyectos/readme/distrito-puerto3d.jpg" width="960" height="540" alt="Vista en 3D del puerto pesquero" loading="lazy"><figcaption>El puerto</figcaption></figure>
     </div>` : ""}
     <section class="request-box" id="propuesta">
       <div>
