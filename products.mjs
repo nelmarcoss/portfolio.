@@ -104,12 +104,12 @@ const products = [
     "distrito",
     "/",
     "Simulador urbano",
-    "Del pueblo al puerto",
-    "Dos vecinos estrenan la primera casa. Mientras el pueblo crece, recorre sus calles en 3D y vuelve al puerto al atardecer para ver cómo cambia la luz.",
-    "Luz local y texturas fotográficas",
-    "Comercio con cuatro municipios",
-    "Visitantes que recuerdan sus viajes",
-    "En Distrito 1.1 puedes comparar el precio del cereal en Vega del Cierzo y Dos Mares, dar prioridad a una ruta y consultar cuánto cuesta cada envío.",
+    "Una ciudad que crece sola",
+    "El ayuntamiento decide dónde construir. Tú puedes recorrer la ciudad en 3D, seguir a una familia desde su primera mudanza y participar en las decisiones municipales.",
+    "Calles y viviendas de construcción autónoma",
+    "Rutas con cuatro municipios",
+    "Historias de varias generaciones",
+    "En Distrito 1.2 puedes ver a dos amigos encontrarse en el parque, seguir un pedido desde la lonja y comparar en el Diario la primera casa con el barrio que creció a su alrededor.",
     "Distrito"
   ]
 ];

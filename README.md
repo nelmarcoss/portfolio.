@@ -31,13 +31,13 @@ La galería reúne 15 proyectos. Puedes elegir entre cuadrícula y lista, filtra
 
 Sin JavaScript se muestran todos los proyectos, las fichas y los enlaces de contacto. Los filtros y el formulario para preparar el correo se activan al cargar sus scripts. La web sigue las preferencias del sistema para el modo oscuro y la reducción de movimiento.
 
-## Distrito 1.1 · Simulador urbano
+## Distrito 1.2 · Simulador urbano
 
 [Ver ficha](https://nmclabs.dev/proyectos/distrito/) · [Jugar a Distrito](https://distrito.nmclabs.dev/)
 
 <a href="https://distrito.nmclabs.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://nmclabs.dev/proyectos/distrito-brand-dark.webp"><img src="https://nmclabs.dev/proyectos/distrito-brand-light.webp" width="1200" height="750" alt="Vista de la ciudad y sus barrios en Distrito"></picture></a>
 
-Todo empieza con una casa y dos vecinos. Pulsa **3D** para recorrer el pueblo, girar la cámara y acercarte al puerto. La luz sigue la hora local del municipio y el terreno usa texturas fotográficas.
+Todo empieza con una casa y dos vecinos. La ciudad se construye sola y tú puedes seguir a los vecinos y participar en decisiones del ayuntamiento. Abre **Diario → Archivo de la ciudad** para comparar la primera vivienda y los barrios de hoy. Pulsa **3D** para recorrer el pueblo, girar la cámara y acercarte al puerto. La luz sigue la hora local del municipio y el terreno usa texturas fotográficas.
 
 | El pueblo | El puerto |
 | --- | --- |

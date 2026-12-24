@@ -65,6 +65,8 @@ test('Distrito se puede filtrar, abrir y jugar desde la galería en ambos idioma
   assert.equal(dictionary.Jugar, 'Play');
   assert.equal(values(card, /href="(https:\/\/distrito\.nmclabs\.dev\/)"/g).length, 2);
   assert.ok(card.includes('href="/proyectos/distrito/"'));
+  assert.match(card, /La ciudad se construye sola/);
+  assert.doesNotMatch(card, /observ[ae] o constru|construye tu ciudad/i);
   for (const text of [...values(card, /<p>([\s\S]*?)<\/p>/g), ...values(card, /(?:alt|aria-label)="([^"]+)"/g)]) {
     const key = text.trim().replace(/\s+/g,' ');
     assert.ok(dictionary[key], key);
