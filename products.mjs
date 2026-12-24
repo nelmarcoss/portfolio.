@@ -105,11 +105,11 @@ const products = [
     "/",
     "Simulador urbano",
     "Una ciudad que crece sola",
-    "Elige un mapa y observa cómo se forman los barrios desde la primera vivienda. Sigue a una familia, recorre las líneas de autobús o abre el modo Construir para trazar tus propias calles.",
+    "Toma las riendas de la alcaldía. Decide cómo afrontar una huelga o la falta de vivienda y lee en el diario qué les ha pasado a los vecinos. También puedes construir cada barrio a tu manera.",
     "Tres mapas con climas distintos",
     "Amanecer y ocaso según tu zona",
-    "Familias, empleo y transporte",
-    "En el modo autónomo, un día dura 24 horas. Al volver, el navegador calcula lo que ha cambiado en tu ausencia. También puedes acelerar y ver un año en unos segundos.",
+    "Decisiones y periódico diario",
+    "Cada 24 horas avanza un mes y la luz sigue tu hora local. Si pasas tres días fuera, al volver verás qué ha cambiado en tres meses y qué decisiones siguen pendientes.",
     "Distrito"
   ]
 ];

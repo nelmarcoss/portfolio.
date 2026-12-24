@@ -37,7 +37,7 @@ Sin JavaScript se muestran todos los proyectos, las fichas y los enlaces de cont
 
 <a href="https://distrito.nmclabs.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://nmclabs.dev/proyectos/distrito-brand-dark.webp"><img src="https://nmclabs.dev/proyectos/distrito-brand-light.webp" width="1200" height="750" alt="Puerto Alba con torres, autobuses y un puente hacia el nuevo barrio"></picture></a>
 
-Elige entre Puerto Alba, Río Claro y Bahía Norte. En el [modo autónomo](https://distrito.nmclabs.dev/?modo=autonomo) empiezas con el ayuntamiento y ves cómo llegan las primeras familias. La luz sigue la hora local. Un día dura 24 horas y, al volver, la simulación calcula qué ha pasado en tu ausencia. Puedes acelerar el tiempo, seguir a un vecino o ver qué barrios se han conectado en autobús.
+Elige entre Puerto Alba, Río Claro y Bahía Norte. En el [modo autónomo](https://distrito.nmclabs.dev/?modo=autonomo) empiezas con el ayuntamiento y ves cómo llegan las primeras familias. La luz sigue la hora local. Cada 24 horas avanza un mes. Resuelve los asuntos de la alcaldía o elige la política que se aplicará si vence el plazo. Al volver verás el balance de tu ausencia y podrás leer el diario de la ciudad.
 
 Cada mapa guarda dos partidas en el navegador, una autónoma y otra en modo Construir. Para continuar en otro dispositivo, exporta la partida desde el juego e importa allí el archivo.
 
